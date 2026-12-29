@@ -2,7 +2,7 @@ I work on the [Vesuvius Challenge](https://scrollprize.org): reading Herculaneum
 
 | | |
 |---|---|
-| [VOLUTA](https://andreashad04.github.io/voluta/) | Six closed scrolls I unrolled, with ink. You can see them to the same scale in your browser. |
+| [VOLUTA](https://andreashad04.github.io/voluta/) | Seven closed scrolls I unrolled, six of them with ink. You can see them to the same scale in your browser. |
 | [KOLLEMA](https://andreashad04.github.io/kollema/) | Cubes of the scans with their papyrus sheets numbered, to train and test models that follow a sheet. |
 | [PHYLLO](https://andreashad04.github.io/herculaneum-stacks/) | Flat blocks of stacked papyrus, opened sheet by sheet. |
 | [KALAMOS](https://andreashad04.github.io/kalamos/) | Reads the ink on a flattened sheet with one command. It runs on a Mac too, and the weights are on [Hugging Face](https://huggingface.co/andreashad). |
