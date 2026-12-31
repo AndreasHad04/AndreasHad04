@@ -3,7 +3,7 @@ I work on the [Vesuvius Challenge](https://scrollprize.org): reading Herculaneum
 | | |
 |---|---|
 | [VOLUTA](https://andreashad04.github.io/voluta/) | Seven closed scrolls I unrolled, six of them with ink. You can see them to the same scale in your browser. |
-| [KOLLEMA](https://huggingface.co/datasets/andreashad/kollema-windings) | The team's winding model v3 trained further on fibres traced by hand. At heights it never saw it jumps to another sheet in 5.4% of the stretches of fibre, v3 in 10.1%. With it come [cubes with numbered sheets](https://andreashad04.github.io/kollema/) to train your own. |
+| [KOLLEMA](https://huggingface.co/datasets/andreashad/kollema-windings) | The team's winding model v4 trained further on sheet counts and fibres marked by hand. At heights it never saw, two places on one sheet get different numbers in 5.3% of the pairs, with v4 in 9.7%. One command numbers the sheets anywhere in a scan. With it come 141 cubes with a number on every sheet and [1,073 random ones](https://andreashad04.github.io/kollema/) to train your own. |
 | [MITOS](https://andreashad04.github.io/mitos/) | The papyrus fibres of six closed scrolls as lines in the scan. [One command](https://github.com/AndreasHad04/mitos) says which turn a segment lies on and where it goes over to another. |
 | [PHYLLO](https://andreashad04.github.io/herculaneum-stacks/) | Flat blocks of stacked papyrus, opened sheet by sheet. |
 | [KALAMOS](https://andreashad04.github.io/kalamos/) | Reads the ink on a flattened sheet with one command. It runs on a Mac too, and the weights are on [Hugging Face](https://huggingface.co/andreashad). |
